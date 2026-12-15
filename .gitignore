@@ -1,0 +1,10 @@
+.pio/
+work/
+__pycache__/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.mov
+*.MOV
+.env
